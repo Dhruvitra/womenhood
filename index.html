@@ -2438,30 +2438,55 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
   }
   .hero-trust-chips {
     display: flex !important;
-    flex-wrap: nowrap !important;
+    flex-wrap: wrap !important;
     justify-content: center !important;
     align-items: center !important;
-    gap: 2px !important;
+    gap: 6px !important;
     width: 100% !important;
     max-width: 100% !important;
   }
   .hero-trust-chips .trust-chip {
-    padding: 3px 4px !important;
-    font-size: 7.5px !important;
+    padding: 5px 10px !important;
+    font-size: 11px !important;
     line-height: 1.2 !important;
     white-space: nowrap !important;
     flex: 0 0 auto !important;
-    gap: 2px !important;
+    gap: 4px !important;
+  }
+  .hero-trust-chips .trust-chip:nth-child(2) {
+    order: 1 !important;
+  }
+  .hero-trust-chips .trust-chip:nth-child(3) {
+    order: 2 !important;
+  }
+  .hero-trust-chips .trust-chip:first-child {
+    order: 3 !important;
   }
   .hero-trust-chips .trust-chip .chip-icon {
-    width: 9px !important;
-    height: 9px !important;
-    font-size: 8px !important;
+    width: 12px !important;
+    height: 12px !important;
+    font-size: 11px !important;
     flex-shrink: 0 !important;
   }
   .hero-trust-chips .trust-chip .chip-text {
-    font-size: 7.5px !important;
+    font-size: 11px !important;
     white-space: nowrap !important;
+  }
+  .hero-ctas {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+  .hero-ctas .btn {
+    width: auto !important;
+    flex: 1 !important;
+    padding: 12px 10px !important;
+    font-size: 12px !important;
+    white-space: nowrap !important;
+    text-align: center !important;
   }
   .founder-badges {
     display: flex !important;
