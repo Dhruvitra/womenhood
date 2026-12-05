@@ -640,9 +640,9 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
   .meno-stats-grid .meno-stat h3, .meno-stats-grid .meno-stat p { margin: 0 !important; }
   .page-blog-view .bar { display: flex !important; flex-direction: column !important; align-items: stretch !important; gap: 12px !important; }
   .page-blog-view .sort select { width: auto !important; min-width: 115px !important; }
-  .page-blog-view .filters { width: 100% !important; display: flex !important; flex-wrap: nowrap !important; overflow-x: auto !important; gap: 8px !important; padding-bottom: 6px !important; scrollbar-width: none; }
-  .page-blog-view .filters::-webkit-scrollbar { display: none; }
-  .page-blog-view .filters > button, .page-blog-view .filters > a { flex: 0 0 auto !important; white-space: nowrap !important; }
+  .page-blog-view .chips, .page-blog-view .filters { width: 100% !important; display: flex !important; flex-direction: row !important; flex-wrap: nowrap !important; overflow-x: auto !important; gap: 8px !important; padding-bottom: 6px !important; scrollbar-width: none; }
+  .page-blog-view .chips::-webkit-scrollbar, .page-blog-view .filters::-webkit-scrollbar { display: none; }
+  .page-blog-view .chips > *, .page-blog-view .filters > * { flex: 0 0 auto !important; white-space: nowrap !important; }
   .page-blog-view .sort { display: flex !important; align-items: center !important; justify-content: space-between !important; width: 100% !important; gap: 10px !important; }
   .page-blog-view .sort span, .page-blog-view .sort label { white-space: nowrap !important; }
   html, body { overflow-x: clip !important; max-width: 100% !important; }
