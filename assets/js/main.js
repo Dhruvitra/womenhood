@@ -162,28 +162,6 @@ document.addEventListener('DOMContentLoaded', function () {
   setupCarousel('videoViewport', 'videoPrev', 'videoNext', 'videoDots', 300);
   setupCarousel('reviewViewport', 'reviewPrev', 'reviewNext', 'reviewDots', 380);
 
-  // Mobile-only auto-move for Patient Reviews carousel
-  (function () {
-    var viewport = document.getElementById('reviewViewport');
-    if (!viewport) return;
-    var paused = false;
-    viewport.addEventListener('touchstart', function () { paused = true; }, { passive: true });
-    viewport.addEventListener('touchend', function () { paused = false; }, { passive: true });
-    viewport.addEventListener('mouseenter', function () { paused = true; });
-    viewport.addEventListener('mouseleave', function () { paused = false; });
-
-    setInterval(function () {
-      if (paused || window.innerWidth > 767) return;
-      var maxScroll = viewport.scrollWidth - viewport.clientWidth;
-      if (maxScroll <= 0) return;
-      if (viewport.scrollLeft + 10 >= maxScroll) {
-        viewport.scrollTo({ left: 0, behavior: 'smooth' });
-      } else {
-        viewport.scrollBy({ left: viewport.clientWidth, behavior: 'smooth' });
-      }
-    }, 3500);
-  })();
-
   // Mobile-only Footer Accordion Dropdowns
   document.querySelectorAll('.footer-col:not(.footer-col-about) .footer-col-title').forEach(function (title) {
     title.addEventListener('click', function () {
