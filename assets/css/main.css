@@ -26392,7 +26392,6 @@ section a[href*="wa.me"].btn-white {
 ... [truncated for diff preview]
 
 
-@media (max-width: 767px) {
   .about-stats-strip {
     padding: 18px 0 !important;
   }
@@ -26421,4 +26420,3 @@ section a[href*="wa.me"].btn-white {
   .about-stats-strip .about-stat-item:nth-child(2) { animation-delay: 3.5s; }
   .about-stats-strip .about-stat-item:nth-child(3) { animation-delay: 7s; }
   .about-stats-strip .about-stat-item:nth-child(4) { animation-delay: 10.5s; }
-}
