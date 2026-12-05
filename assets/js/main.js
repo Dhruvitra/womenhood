@@ -962,4 +962,23 @@ document.addEventListener('DOMContentLoaded', function () {
 document.querySelectorAll('.journey-section button, .journey-section [data-step], .journey-section .milestone-btn').forEach(function(btn, idx) { btn.addEventListener('click', function() { if (window.innerWidth > 767) return; var cards = document.querySelectorAll('.journey-section .journey-card, .journey-section .milestone-card'); if (cards[idx]) cards[idx].scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); }); });
 
 // 5. Mobile: auto 3D hover on Why Women Choose Us scroll
-(function(){ var strip = document.querySelector('.why-choose-strip'); if (!strip || !('IntersectionObserver' in window)) return; var io = new IntersectionObserver(function(entries){ entries.forEach(function(e){ e.target.classList.toggle('is-3d-active', e.isIntersecting); }); }, { root: strip, threshold: 0.65 }); strip.querySelectorAll('.reason-item').forEach(function(el){ io.observe(el); }); })();
+(function(){
+  var strip = document.querySelector('.why-choose-strip');
+  if (!strip) return;
+  var items = strip.querySelectorAll('.reason-item');
+  if (!items.length) return;
+  function updateActiveCard() {
+    if (window.innerWidth > 767) return;
+    var stripCenter = strip.getBoundingClientRect().left + strip.clientWidth / 2;
+    var closest = null, minDist = Infinity;
+    items.forEach(function(el) {
+      var r = el.getBoundingClientRect();
+      var dist = Math.abs((r.left + r.width / 2) - stripCenter);
+      if (dist < minDist) { minDist = dist; closest = el; }
+    });
+    items.forEach(function(el) { el.classList.toggle('is-3d-active', el === closest); });
+  }
+  strip.addEventListener('scroll', updateActiveCard, { passive: true });
+  window.addEventListener('scroll', updateActiveCard, { passive: true });
+  updateActiveCard();
+})();
