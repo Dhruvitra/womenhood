@@ -790,7 +790,10 @@ document.querySelectorAll('.wh-pcos-page .qa button').forEach(function(b){
 <!-- Footer (Figma Node 1:767) -->
 <style>
 @media (max-width: 767px) {
-  body { padding-bottom: 56px !important; }
+  body { padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px)) !important; }
+  .mobile-sticky-bar { padding-bottom: calc(8px + env(safe-area-inset-bottom, 0px)) !important; z-index: 990 !important; }
+  .hero-description, .founder-bio, .guide-desc, .booking-subtext { font-size: 15px !important; line-height: 1.55 !important; }
+  .carousel-track, .videos-track, .reviews-track, .blog-track, .facilities-track { scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
   [class*="wh-"][class*="-page"] .hero .bg img { display: block !important; opacity: 0.88 !important; object-position: 75% center !important; }
   [class*="wh-"][class*="-page"] .hero .bg::after { background: linear-gradient(180deg, rgba(253, 246, 245, 0.15) 0%, rgba(253, 246, 245, 0.42) 100%) !important; }
   .wh-delivery-page .pills .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
