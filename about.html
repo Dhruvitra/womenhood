@@ -691,6 +691,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <style>
 @media (max-width: 767px) {
   body { padding-bottom: 56px !important; }
+  [class*="wh-"][class*="-page"] .hero .bg img { display: block !important; opacity: 0.88 !important; object-position: 75% center !important; }
+  [class*="wh-"][class*="-page"] .hero .bg::after { background: linear-gradient(180deg, rgba(253, 246, 245, 0.15) 0%, rgba(253, 246, 245, 0.42) 100%) !important; }
   .site-footer { padding-bottom: 16px !important; }
   .site-footer .footer-bottom { padding-bottom: 8px !important; margin-bottom: 0 !important; }
   .footer-col:not(.footer-col-about) .footer-link-list,
