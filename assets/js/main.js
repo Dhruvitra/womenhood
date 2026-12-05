@@ -957,3 +957,6 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 });
+
+// 4. Mobile: scroll active journey card into view on step click
+document.querySelectorAll('.journey-section button, .journey-section [data-step], .journey-section .milestone-btn').forEach(function(btn, idx) { btn.addEventListener('click', function() { if (window.innerWidth > 767) return; var cards = document.querySelectorAll('.journey-section .journey-card, .journey-section .milestone-card'); if (cards[idx]) cards[idx].scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); }); });
