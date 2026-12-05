@@ -2834,12 +2834,18 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
     left: 0 !important;
     right: 0 !important;
   }
-  .hero-composite-img {
-    width: 100% !important;
-    max-width: 100% !important;
-    height: auto !important;
-    object-fit: contain !important;
-    display: block !important;
+  .reviews-cta-wrap,
+  .blog-cta-wrap,
+  .founder-btn-wrap,
+  .location-actions-row,
+  .reels-btn-wrap {
+    justify-content: flex-start !important;
+    text-align: left !important;
+  }
+  .reviews-cta-wrap .btn,
+  .blog-cta-wrap .btn {
+    margin-left: 0 !important;
+    margin-right: auto !important;
   }
 }
 </style>
