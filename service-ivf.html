@@ -76,6 +76,13 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
   .bhero > img, .chero > img, .ghero > img.ghero-bg, .ihero > img, .fvhero > img, .page-blog-view .hero > img, [class*="wh-"][class*="-page"] .hero .bg img {
     display: block !important; opacity: 0.9 !important; width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: right center !important;
   }
+  .bhero::after, .chero::after, .ghero::after, .ihero::after, .fvhero::after, .page-blog-view .hero::after {
+    content: "" !important; position: absolute !important; inset: 0 !important; z-index: 1 !important; pointer-events: none !important;
+    background: linear-gradient(180deg, rgba(255, 250, 248, 0.72) 0%, rgba(255, 250, 248, 0.82) 100%) !important;
+  }
+  .bhero .wrap, .chero .wrap, .ghero .wrap, .ihero .wrap, .fvhero .wrap, .page-blog-view .hero .wrap {
+    position: relative !important; z-index: 2 !important;
+  }
 }
 </style>
 </head>
