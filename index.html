@@ -2004,6 +2004,13 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
   html, body { overflow-x: clip !important; max-width: 100% !important; }
   .site-main, .site-main > section, .site-container, .wrap, .about-polaroid-collage, .about-polaroid-card { max-width: 100% !important; box-sizing: border-box !important; }
   .about-polaroid-collage { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; width: 100% !important; }
+  .hero-banner { display: flex !important; flex-direction: column !important; align-items: stretch !important; min-height: 0 !important; padding: 0 0 24px 0 !important; background: linear-gradient(157.38deg, #fbedf1 0%, #f6dce4 71.43%) !important; }
+  .hero-bg-overlay, .hero-light-wash, .hero-ambient-circle { display: none !important; }
+  .hero-banner > .hero-visual { position: relative !important; inset: auto !important; width: 100% !important; height: 300px !important; opacity: 1 !important; overflow: hidden !important; }
+  .hero-banner .hero-visual-photo { position: relative !important; inset: auto !important; width: 100% !important; height: 100% !important; overflow: hidden !important; }
+  .hero-banner .hero-composite-img { position: absolute !important; top: 0 !important; left: 50% !important; width: auto !important; max-width: none !important; height: 124% !important; object-fit: cover !important; transform: translateX(-76%) !important; }
+  .hero-container { min-height: 0 !important; margin-top: -22px !important; padding: 0 16px !important; }
+  .hero-glass-card { background: linear-gradient(145deg, rgba(255,255,255,0.72), rgba(253,244,247,0.78)), url("assets/images/home-hero-office-bg.png") center/cover no-repeat !important; border: 1px solid rgba(255,255,255,0.95) !important; border-radius: 24px !important; padding: 24px 18px !important; }
   .site-footer { padding-bottom: 16px !important; }
   .site-footer .footer-bottom { padding-bottom: 8px !important; margin-bottom: 0 !important; }
   .footer-col:not(.footer-col-about) .footer-link-list,
