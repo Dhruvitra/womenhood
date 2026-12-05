@@ -2810,6 +2810,18 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
     flex-direction: column-reverse !important;
     gap: 16px !important;
   }
+  /* Hero banner image: fit cleanly on mobile without cropping */
+  .hero-visual,
+  .hero-visual-photo {
+    height: auto !important;
+    min-height: 0 !important;
+  }
+  .hero-composite-img {
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    object-position: center top !important;
+  }
 }
 </style>
 </body>
