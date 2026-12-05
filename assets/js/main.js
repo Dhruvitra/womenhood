@@ -960,3 +960,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
 // 4. Mobile: scroll active journey card into view on step click
 document.querySelectorAll('.journey-section button, .journey-section [data-step], .journey-section .milestone-btn').forEach(function(btn, idx) { btn.addEventListener('click', function() { if (window.innerWidth > 767) return; var cards = document.querySelectorAll('.journey-section .journey-card, .journey-section .milestone-card'); if (cards[idx]) cards[idx].scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); }); });
+
+// 5. Mobile: auto 3D hover on Why Women Choose Us scroll
+(function(){ var strip = document.querySelector('.why-choose-strip'); if (!strip || !('IntersectionObserver' in window)) return; var io = new IntersectionObserver(function(entries){ entries.forEach(function(e){ e.target.classList.toggle('is-3d-active', e.isIntersecting); }); }, { root: strip, threshold: 0.65 }); strip.querySelectorAll('.reason-item').forEach(function(el){ io.observe(el); }); })();
