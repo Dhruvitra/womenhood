@@ -761,6 +761,17 @@ document.addEventListener('DOMContentLoaded', function(){
 
 
 <!-- Footer (Figma Node 1:767) -->
+<style>
+@media (max-width: 767px) {
+  body { padding-bottom: 56px !important; }
+  .site-footer { padding-bottom: 16px !important; }
+  .site-footer .footer-bottom { padding-bottom: 8px !important; margin-bottom: 0 !important; }
+  .footer-col:not(.footer-col-about) .footer-link-list,
+  .footer-col:not(.footer-col-about) .footer-contact-list { display: none !important; }
+  .footer-col:not(.footer-col-about).is-open .footer-link-list,
+  .footer-col:not(.footer-col-about).is-open .footer-contact-list { display: flex !important; flex-direction: column; }
+}
+</style>
 <footer id="colophon" class="site-footer" data-node-id="1:767">
 	<div class="footer-container">
 		
