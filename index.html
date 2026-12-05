@@ -2532,6 +2532,57 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
     font-size: 24px !important;
     white-space: nowrap !important;
   }
+  /* 1) Meet Dr. Karishma Mehta: image first, then text */
+  .founder-container {
+    display: flex !important;
+    flex-direction: column-reverse !important;
+  }
+  /* 2) What Brings You In Today?: center last card */
+  .concerns-grid .concern-card:last-child {
+    grid-column: 1 / -1 !important;
+    max-width: calc(50% - 6px) !important;
+    width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  /* 3) Facilities chips: 4 + 2 + 1 layout */
+  .facilities-chips,
+  .facility-chips {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 5px !important;
+  }
+  .facilities-chips .facility-chip,
+  .facility-chips .facility-chip {
+    font-size: 10px !important;
+    padding: 5px 8px !important;
+    white-space: nowrap !important;
+  }
+  /* 4) What Patients Say: center button */
+  .reviews-section .reviews-footer,
+  .reviews-section .reviews-cta {
+    display: flex !important;
+    justify-content: center !important;
+    text-align: center !important;
+  }
+  .reviews-section .reviews-footer .btn,
+  .reviews-section .reviews-cta .btn {
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  /* 5) Women's Health, Explained Simply: center button */
+  .blog-section .blog-footer,
+  .blog-section .blog-cta {
+    display: flex !important;
+    justify-content: center !important;
+    text-align: center !important;
+  }
+  .blog-section .blog-footer .btn,
+  .blog-section .blog-cta .btn {
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
 }
 </style>
 </body>
