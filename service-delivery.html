@@ -1209,5 +1209,39 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
 //# sourceURL=index.htmlwp-includes/js/wp-emoji-loader.min.js
 </script>
 <style>.stats .stat.dim h3, .stats .stat h3 { color: #ffffff !important; }</style>
+<style>
+@media (max-width: 767px) {
+  .rooms {
+    padding-top: 28px !important;
+    padding-bottom: 28px !important;
+  }
+  .rooms .wrap {
+    gap: 16px !important;
+  }
+  .rooms .rcol {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+  .rooms .rcol > div {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1 !important;
+    margin: 0 !important;
+  }
+  .rooms .rcol > div img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+  .rooms .rcol .card b {
+    color: #ffffff !important;
+  }
+}
+</style>
 </body>
 </html>
