@@ -489,43 +489,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 					<div class="fv-find-details">
 						<h2 class="fv-find-title">Finding <em>Us</em></h2>
 						<ul class="fv-loc-list">
-							<li>
-								<span class="fv-loc-ic" aria-hidden="true">
-									<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-								</span>
-								<div>
-									<span class="fv-loc-label">ADDRESS</span>
-									<p class="fv-loc-val">401, Sun Atmosphere, Opposite Club O7, Shela, Ahmedabad</p>
-								</div>
-							</li>
-							<li>
-								<span class="fv-loc-ic" aria-hidden="true">
-									<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20V4h12v16"></path><path d="M4 20h16"></path><path d="M14.5 12h.01"></path></svg>
-								</span>
-								<div>
-									<span class="fv-loc-label">FLOOR &amp; LIFT</span>
-									<p class="fv-loc-val">4th floor, Office 401 &middot; lift [confirm]</p>
-								</div>
-							</li>
-							<li>
-								<span class="fv-loc-ic" aria-hidden="true">
-									<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
-								</span>
-								<div>
-									<span class="fv-loc-label">IN THE SAME BUILDING</span>
-									<p class="fv-loc-val">Lotus and Tatra are in the same building. Look for Womanhood Hospital on 4th.</p>
-								</div>
-							</li>
-							<li>
-								<span class="fv-loc-ic" aria-hidden="true">
-									<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12 6.8 7.2A2 2 0 0 1 8.7 6h6.6a2 2 0 0 1 1.9 1.2L19 12"></path><rect x="4" y="12" width="16" height="5" rx="1"></rect><path d="M6.5 17v2"></path><path d="M17.5 17v2"></path></svg>
-								</span>
-								<div>
-									<span class="fv-loc-label">PARKING</span>
-									<p class="fv-loc-val">[Details]</p>
-								</div>
-							</li>
-						</ul>
+							</ul>
 						<a href="https://www.google.com/maps/search/?api=1&amp;query=Womanhood+Hospital%2C+401+Sun+Atmosphere%2C+Opposite+Club+O7%2C+Shela%2C+Ahmedabad+380057" target="_blank" rel="noopener" class="fv-dir-btn">
 							<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
 							GET DIRECTIONS
@@ -643,6 +607,42 @@ document.addEventListener('DOMContentLoaded', function() {
   html, body { overflow-x: clip !important; max-width: 100% !important; }
   .site-main, .site-main > section, .site-container, .wrap, .about-polaroid-collage, .about-polaroid-card { max-width: 100% !important; box-sizing: border-box !important; }
   .about-polaroid-collage { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; width: 100% !important; }
+  /* Hospital-Grade Mobile Refinements (<= 767px only) */
+  .cred-code .highlight-cyan, .wh-preg-page .stat.dim h3 {
+    background: none !important; -webkit-background-clip: initial !important; background-clip: initial !important;
+    -webkit-text-fill-color: #e8458b !important; color: #e8458b !important; animation: none !important;
+  }
+  .achievements-section .achievements-grid,
+  .about-stats-strip .about-stats-grid,
+  .doctor-creds-strip .doctor-creds-grid,
+  .meno-stats-grid,
+  [class*="wh-"][class*="-page"] .stats .wrap {
+    display: grid !important; grid-template-columns: repeat(2, 1fr) !important; gap: 12px !important;
+    height: auto !important; overflow: visible !important;
+  }
+  .achievements-section .achievement-item,
+  .about-stats-strip .about-stat-item,
+  .doctor-creds-strip .cred-col,
+  .meno-stats-grid .meno-stat,
+  [class*="wh-"][class*="-page"] .stat {
+    position: static !important; inset: auto !important; opacity: 1 !important; visibility: visible !important;
+    animation: none !important; transform: none !important; padding: 12px 10px !important; min-height: 0 !important;
+  }
+  .bhero, .chero, .ghero, .ihero, .fvhero, .page-blog-view .hero, [class*="wh-"][class*="-page"] .hero {
+    display: flex !important; flex-direction: column !important; align-items: stretch !important;
+    min-height: 0 !important; padding: 0 !important; background: #FFFAF8 !important;
+  }
+  .bhero > img, .chero > img, .ghero > img.ghero-bg, .ihero > img, .fvhero > img, .page-blog-view .hero > img,
+  [class*="wh-"][class*="-page"] .hero .bg {
+    position: relative !important; inset: auto !important; width: 100% !important; height: 200px !important; opacity: 1 !important;
+  }
+  [class*="wh-"][class*="-page"] .hero .bg img { height: 100% !important; opacity: 1 !important; object-fit: cover !important; }
+  .bhero::after, .chero::after, .ghero::after, .ihero::after, .fvhero::after, .page-blog-view .hero::after,
+  [class*="wh-"][class*="-page"] .hero .bg::after { display: none !important; }
+  .bhero .wrap, .chero .wrap, .ghero .wrap, .ihero .wrap, .fvhero .wrap, .page-blog-view .hero .wrap,
+  [class*="wh-"][class*="-page"] .hero .wrap {
+    position: relative !important; padding: 22px 16px 26px !important; width: 100% !important; background: #FFFAF8 !important;
+  }
   .site-footer { padding-bottom: 16px !important; }
   .site-footer .footer-bottom { padding-bottom: 8px !important; margin-bottom: 0 !important; }
   .footer-col:not(.footer-col-about) .footer-link-list,
