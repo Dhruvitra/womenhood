@@ -587,6 +587,9 @@ document.addEventListener('DOMContentLoaded', function() {
   .page-blog-view .filters > button, .page-blog-view .filters > a { flex: 0 0 auto !important; white-space: nowrap !important; }
   .page-blog-view .sort { display: flex !important; align-items: center !important; justify-content: space-between !important; width: 100% !important; gap: 10px !important; }
   .page-blog-view .sort span, .page-blog-view .sort label { white-space: nowrap !important; }
+  html, body { overflow-x: clip !important; max-width: 100% !important; }
+  .site-main, .site-main > section, .site-container, .wrap, .about-polaroid-collage, .about-polaroid-card { max-width: 100% !important; box-sizing: border-box !important; }
+  .about-polaroid-collage { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; width: 100% !important; }
   .site-footer { padding-bottom: 16px !important; }
   .site-footer .footer-bottom { padding-bottom: 8px !important; margin-bottom: 0 !important; }
   .footer-col:not(.footer-col-about) .footer-link-list,
