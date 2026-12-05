@@ -2746,10 +2746,12 @@ button {
   }
   .health-guide-card {
     flex-direction: column;
+    gap: 20px;
   }
   .guide-photo-col,
   .guide-copy-col {
     width: 100%;
+    min-height: 0;
   }
   .guide-photo-fade {
     display: none;
