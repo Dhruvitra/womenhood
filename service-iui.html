@@ -604,7 +604,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 	</section>
 
 	<!-- Stats -->
-	<section class="stats">
+	<style>@media (max-width: 767px) { .wh-iui-page .stats { padding: 16px 0 !important; } .wh-iui-page .stats .wrap { position: relative !important; display: block !important; height: 96px !important; overflow: hidden !important; } .wh-iui-page .stat { position: absolute !important; inset: 0 !important; display: flex !important; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 16px !important; min-height: 0 !important; opacity: 0; visibility: hidden; animation: whAchievementSlideRTL 14s cubic-bezier(0.22, 1, 0.36, 1) infinite; } .wh-iui-page .stat + .stat::before { display: none !important; } .wh-iui-page .stat:nth-child(1) { animation-delay: 0s; } .wh-iui-page .stat:nth-child(2) { animation-delay: 3.5s; } .wh-iui-page .stat:nth-child(3) { animation-delay: 7s; } .wh-iui-page .stat:nth-child(4) { animation-delay: 10.5s; } }</style>
+<section class="stats">
 		<div class="wrap">
 			<div class="stat"><h3>Day-care</h3><p>No hospital stay needed</p></div>
 			<div class="stat"><h3>Timed</h3><p>Done around ovulation, tracked on scans</p></div>

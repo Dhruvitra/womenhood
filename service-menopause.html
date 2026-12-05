@@ -385,7 +385,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 	<!-- Stats Strip -->
 	<section class="meno-stats-section">
 		<div class="site-container">
-			<div class="meno-stats-grid">
+			<style>@media (max-width: 767px) { .meno-stats-grid { position: relative !important; display: block !important; height: 96px !important; overflow: hidden !important; } .meno-stats-grid .meno-stat { position: absolute !important; inset: 0 !important; display: flex !important; flex-direction: column; align-items: center; justify-content: center; text-align: center; opacity: 0; visibility: hidden; animation: whAchievementSlideRTL 14s cubic-bezier(0.22, 1, 0.36, 1) infinite; } .meno-stats-grid .meno-stat + .meno-stat::before { display: none !important; } .meno-stats-grid .meno-stat:nth-child(1) { animation-delay: 0s; } .meno-stats-grid .meno-stat:nth-child(2) { animation-delay: 3.5s; } .meno-stats-grid .meno-stat:nth-child(3) { animation-delay: 7s; } .meno-stats-grid .meno-stat:nth-child(4) { animation-delay: 10.5s; } }</style>
+<div class="meno-stats-grid">
 				<div class="meno-stat meno-stat-dim">
 					<h3>40s</h3>
 					<p>when changes often begin</p>
