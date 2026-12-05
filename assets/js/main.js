@@ -981,18 +981,4 @@ document.querySelectorAll('.journey-section button, .journey-section [data-step]
   strip.addEventListener('scroll', updateActiveCard, { passive: true });
   window.addEventListener('scroll', updateActiveCard, { passive: true });
   updateActiveCard();
-
-  var paused = false;
-  strip.addEventListener('touchstart', function(){ paused = true; }, { passive: true });
-  strip.addEventListener('touchend', function(){ setTimeout(function(){ paused = false; }, 1500); }, { passive: true });
-  setInterval(function(){
-    if (paused || window.innerWidth > 767) return;
-    var maxScroll = strip.scrollWidth - strip.clientWidth;
-    if (maxScroll <= 0) return;
-    if (strip.scrollLeft + 10 >= maxScroll) {
-      strip.scrollTo({ left: 0, behavior: 'smooth' });
-    } else {
-      strip.scrollBy({ left: strip.clientWidth * 0.78, behavior: 'smooth' });
-    }
-  }, 2800);
 })();
