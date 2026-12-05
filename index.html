@@ -2810,10 +2810,30 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
     flex-direction: column-reverse !important;
     gap: 16px !important;
   }
-  /* Hide full hero section on mobile (desktop unchanged) */
+  /* Mobile: show only the full-width hero banner image (hide text card) */
   #home,
   .hero-banner {
+    display: block !important;
+    padding: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+  }
+  .hero-container,
+  .hero-glass-card {
     display: none !important;
+  }
+  .hero-visual,
+  .hero-visual-photo {
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+  .hero-composite-img {
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    display: block !important;
   }
 }
 </style>
