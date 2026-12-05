@@ -2570,26 +2570,28 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
     margin-left: auto !important;
     margin-right: auto !important;
   }
-  /* 3) Facilities chips: equal-size 2-column grid with last box centered */
-  .facilities-chips,
-  .facility-chips {
+  /* 3) Facilities facts-strip: equal-size 2-column grid with last box centered */
+  .facts-strip {
     display: grid !important;
     grid-template-columns: repeat(2, 1fr) !important;
     gap: 8px !important;
     width: 100% !important;
   }
-  .facilities-chips .facility-chip,
-  .facility-chips .facility-chip {
+  .facts-strip .fact-dot {
+    display: none !important;
+  }
+  .facts-strip .fact-text {
     width: 100% !important;
     box-sizing: border-box !important;
     text-align: center !important;
+    display: flex !important;
+    align-items: center !important;
     justify-content: center !important;
     font-size: 11px !important;
     padding: 8px 6px !important;
     white-space: nowrap !important;
   }
-  .facilities-chips .facility-chip:last-child,
-  .facility-chips .facility-chip:last-child {
+  .facts-strip .fact-text:last-child {
     grid-column: 1 / -1 !important;
     max-width: calc(50% - 4px) !important;
     margin-left: auto !important;
