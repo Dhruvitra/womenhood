@@ -2562,13 +2562,24 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
     display: flex !important;
     flex-direction: column-reverse !important;
   }
-  /* 2) What Brings You In Today?: center last card */
+  /* 2) What Brings You In Today?: horizontal scrollable row on mobile */
+  .concerns-cards-row {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    scroll-snap-type: x mandatory !important;
+    -webkit-overflow-scrolling: touch !important;
+    gap: 12px !important;
+    padding-bottom: 8px !important;
+  }
+  .concerns-cards-row .concern-card,
   .concerns-cards-row .concern-card:last-child {
-    grid-column: 1 / -1 !important;
-    max-width: calc(50% - 6px) !important;
-    width: 100% !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
+    flex: 0 0 44% !important;
+    min-width: 44% !important;
+    max-width: 44% !important;
+    width: auto !important;
+    margin: 0 !important;
+    scroll-snap-align: start !important;
   }
   /* 3) Facilities facts-strip: equal-size 2-column grid with last box centered */
   .facts-strip {
