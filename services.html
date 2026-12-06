@@ -1231,9 +1231,9 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
   .services-hero-bg { position: relative !important; width: 100% !important; height: auto !important; object-fit: contain !important; opacity: 1 !important; filter: none !important; mix-blend-mode: normal !important; z-index: 1 !important; display: block !important; -webkit-mask-image: linear-gradient(to bottom, #000 65%, transparent 100%) !important; mask-image: linear-gradient(to bottom, #000 65%, transparent 100%) !important; }
   .services-hero .site-container { padding: 16px !important; width: 100% !important; }
   .services-hero .btn-magenta-hero { width: 100% !important; text-align: center !important; display: block !important; }
-  .stages-grid-5, .services-grid-2, .services-blocks-grid { display: flex !important; flex-wrap: nowrap !important; overflow-x: auto !important; scroll-snap-type: x mandatory !important; -webkit-overflow-scrolling: touch !important; gap: 12px !important; scrollbar-width: none !important; -ms-overflow-style: none !important; }
-  .stages-grid-5::-webkit-scrollbar, .services-grid-2::-webkit-scrollbar, .services-blocks-grid::-webkit-scrollbar { display: none !important; }
-  .stages-grid-5 > *, .services-grid-2 > *, .services-blocks-grid > * { flex: 0 0 76% !important; min-width: 76% !important; max-width: 76% !important; scroll-snap-align: start !important; transition: none !important; transform: none !important; }
+  .stages-grid-5, .services-grid-2, .services-blocks-grid, div:has(> .stage-tile), div:has(> .service-block-card) { display: flex !important; flex-wrap: nowrap !important; overflow-x: auto !important; scroll-snap-type: x mandatory !important; -webkit-overflow-scrolling: touch !important; gap: 12px !important; scrollbar-width: none !important; -ms-overflow-style: none !important; }
+  .stages-grid-5::-webkit-scrollbar, .services-grid-2::-webkit-scrollbar, .services-blocks-grid::-webkit-scrollbar, div:has(> .stage-tile)::-webkit-scrollbar, div:has(> .service-block-card)::-webkit-scrollbar { display: none !important; }
+  .stages-grid-5 > *, .services-grid-2 > *, .services-blocks-grid > *, .stage-tile, .service-block-card { flex: 0 0 76% !important; min-width: 76% !important; max-width: 76% !important; scroll-snap-align: start !important; transition: none !important; transform: none !important; }
 }
 </style>
 </body>
