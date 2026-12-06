@@ -2900,6 +2900,33 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
     margin-left: 0 !important;
     margin-right: auto !important;
   }
+  /* Hide scrollbar line on all mobile horizontal rows & smooth dot animation */
+  .achievements-grid,
+  .concerns-cards-row,
+  .specialities-mosaic,
+  .why-choose-strip,
+  .facilities-viewport,
+  .videos-viewport,
+  .reviews-viewport,
+  .blog-viewport {
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+  }
+  .achievements-grid::-webkit-scrollbar,
+  .concerns-cards-row::-webkit-scrollbar,
+  .specialities-mosaic::-webkit-scrollbar,
+  .why-choose-strip::-webkit-scrollbar,
+  .facilities-viewport::-webkit-scrollbar,
+  .videos-viewport::-webkit-scrollbar,
+  .reviews-viewport::-webkit-scrollbar,
+  .blog-viewport::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+  }
+  .carousel-dots .dot {
+    transition: width 0.3s ease, background-color 0.3s ease, transform 0.3s ease !important;
+  }
 }
 </style>
 </body>
